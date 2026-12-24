@@ -1,0 +1,6 @@
+{
+  "name": "WaffleCAD — Генератор параметрической мебели",
+  "description": "Интерактивный CAD/CAM-генератор параметрической мебели из листового материала (Waffle / Cross-Lap) с 3D-просмотром, 2D-раскладкой на листы и экспортом в DXF, SVG и STL.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
